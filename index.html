@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Juan Ignacio Quindt — Backend & Full Stack Developer (Java · Spring Boot · React)</title>
-  <meta name="description" content="Portfolio profesional de Juan Ignacio Quindt. Ingeniero de software especializado en Java 21, Spring Boot 3, arquitecturas transaccionales resilientes y React.">
+  <title>Juan Ignacio Quindt | Seguridad Informática, AppSec & Desarrollo Full Stack</title>
+  <meta name="description" content="Portfolio de Juan Ignacio Quindt. Seguridad de aplicaciones (OWASP API, DevSecOps), desarrollo backend con Java, Spring Boot, Python y soporte técnico.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -560,10 +560,10 @@
       <div class="nav-inner">
         <a href="#" class="brand">Ignacio<span>Quindt</span></a>
         <div class="nav-links">
-          <a href="#proyectos">Proyectos</a>
-          <a href="#experiencia">Arquitectura</a>
+          <a href="#proyectos">Proyecto principal</a>
+          <a href="#otros-proyectos">Más proyectos</a>
           <a href="#contacto">Contacto</a>
-          <a href="./CV_Juan_Ignacio_Quindt.pdf" target="_blank" class="btn-cv">📄 Descargar CV</a>
+          <a href="./CV_Juan_Ignacio_Quindt.pdf" target="_blank" class="btn-cv">Descargar CV</a>
         </div>
       </div>
     </nav>
@@ -575,31 +575,31 @@
       </div>
       <div class="status-badge">
         <div class="status-dot"></div>
-        Disponible para nuevos desafíos profesionales
+        Disponible para modalidad híbrida (AMBA) o remota
       </div>
       <h1 class="hero-title">
-        Backend & Full Stack<br>
-        <span class="gradient-text">Software Engineer</span>
+        Seguridad Informática &amp;<br>
+        <span class="gradient-text">Desarrollo Full Stack</span>
       </h1>
       <p class="hero-desc">
-        Especializado en <strong>Java 21, Spring Boot 3</strong> y <strong>React</strong>. Diseño arquitecturas bancarias y distribuidas resistentes a fallos, consistencia transaccional ACID y alta concurrencia.
+        Combino desarrollo en <strong>Java 21, Spring Boot y Python</strong> con seguridad de aplicaciones (<strong>AppSec / OWASP API</strong>), controles en <strong>CI/CD</strong> y más de 5 años en soporte técnico e infraestructura.
       </p>
 
       <div class="hero-actions">
-        <a href="#banco-digital" class="btn-primary">⭐ Ver Proyecto Estrella</a>
-        <a href="https://github.com/ignacioquindt" target="_blank" class="btn-secondary">🐙 GitHub</a>
-        <a href="https://linkedin.com/in/juanignacioquindt" target="_blank" class="btn-secondary">💼 LinkedIn</a>
-        <a href="./CV_Juan_Ignacio_Quindt.pdf" target="_blank" class="btn-secondary">📄 CV en PDF</a>
+        <a href="#banco-digital" class="btn-primary">Ver Banco Digital</a>
+        <a href="https://github.com/ignacioquindt" target="_blank" class="btn-secondary">GitHub</a>
+        <a href="https://linkedin.com/in/juanignacioquindt" target="_blank" class="btn-secondary">LinkedIn</a>
+        <a href="./CV_Juan_Ignacio_Quindt.pdf" target="_blank" class="btn-secondary">CV en PDF</a>
       </div>
 
       <div class="stack-bar">
-        <span class="tech-pill hi">Java 21</span>
-        <span class="tech-pill hi">Spring Boot 3.4</span>
-        <span class="tech-pill hi">Spring Security (JWT)</span>
-        <span class="tech-pill">PostgreSQL 18</span>
-        <span class="tech-pill">Transactional Outbox</span>
+        <span class="tech-pill hi">Java 21 &amp; Spring Security</span>
+        <span class="tech-pill hi">OWASP API Top 10</span>
+        <span class="tech-pill hi">CodeQL · Trivy · Gitleaks</span>
+        <span class="tech-pill">Python</span>
+        <span class="tech-pill">PostgreSQL</span>
         <span class="tech-pill">Docker</span>
-        <span class="tech-pill">React 18 SPA</span>
+        <span class="tech-pill">Node.js</span>
         <span class="tech-pill">33 Tests JUnit 5</span>
         <span class="tech-pill">OpenAPI 3 / Swagger</span>
       </div>
@@ -609,20 +609,20 @@
     <section id="proyectos">
       <div class="section-header">
         <div class="section-tag">PROYECTO DESTACADO</div>
-        <h2 class="section-title">Banco Digital — Sistema Bancario Resiliente</h2>
+        <h2 class="section-title">Banco Digital: Core Transaccional y AppSec</h2>
       </div>
 
       <div class="featured-card" id="banco-digital">
         <div class="project-header-bar">
           <div>
-            <h3 class="project-title">Banco Digital: Core Financiero & SPA</h3>
+            <h3 class="project-title">Banco Digital: Backend, Seguridad y CI/CD</h3>
             <p class="project-subtitle">
-              Simulador bancario transaccional de grado productivo. Implementa claves de idempotencia para prevenir cobros duplicados, bloqueo pesimista contra carreras y auditoría distribuida con Correlation IDs.
+              Simulador bancario con transacciones ACID, control de acceso por roles (RBAC), headers HTTP defensivos, revisión documentada bajo OWASP API Top 10 y pipeline DevSecOps en GitHub Actions.
             </p>
           </div>
           <div class="project-badges">
             <span class="badge-feat">✓ 33 Tests en Verde</span>
-            <span class="badge-feat">✓ En Producción</span>
+            <span class="badge-feat">✓ DevSecOps CI</span>
           </div>
         </div>
 
@@ -638,44 +638,44 @@
           <div class="features-grid">
             <div class="feature-box">
               <div class="feature-icon">🛡️</div>
-              <h4 class="feature-title">Idempotencia con UUID v4</h4>
-              <p class="feature-desc">Cada petición de transferencia valida una clave única para garantizar que fallas de red o reenvíos no dupliquen movimientos de dinero.</p>
+              <h4 class="feature-title">Idempotencia y Bloqueo Pesimista</h4>
+              <p class="feature-desc">Claves UUID por operación y bloqueo <code>PESSIMISTIC_WRITE</code> en PostgreSQL para evitar cobros duplicados o condiciones de carrera.</p>
             </div>
             <div class="feature-box">
-              <div class="feature-icon">🔒</div>
-              <h4 class="feature-title">Bloqueo Pesimista</h4>
-              <p class="feature-desc">Previene condiciones de carrera en cuentas compartidas o múltiples débitos simultáneos con <code>PESSIMISTIC_WRITE</code> en PostgreSQL.</p>
+              <div class="feature-icon">🔐</div>
+              <h4 class="feature-title">Controles OWASP API Top 10</h4>
+              <p class="feature-desc">Prevención de BOLA/IDOR validando propiedad de cuentas, RBAC con Spring Security, protección CSRF, rate limit LRU y headers <code>CSP</code> / <code>DENY</code>.</p>
+            </div>
+            <div class="feature-box">
+              <div class="feature-icon">⚙️</div>
+              <h4 class="feature-title">Pipeline DevSecOps en GitHub</h4>
+              <p class="feature-desc">Workflow automático con Gitleaks (secretos), CodeQL (SAST Java/JS) y Trivy (SCA de dependencias, Dockerfile e imagen Docker).</p>
             </div>
             <div class="feature-box">
               <div class="feature-icon">📦</div>
-              <h4 class="feature-title">Transactional Outbox</h4>
-              <p class="feature-desc">Desacopla eventos y notificaciones asíncronas con garantía de entrega sin riesgo de desincronización entre base de datos y eventos.</p>
-            </div>
-            <div class="feature-box">
-              <div class="feature-icon">🔍</div>
-              <h4 class="feature-title">Trazabilidad con Correlation ID</h4>
-              <p class="feature-desc">Filtro distribuido que adjunta un identificador único a cada petición HTTP para auditoría completa y registro en logs en tiempo real.</p>
+              <h4 class="feature-title">Outbox y Trazabilidad</h4>
+              <p class="feature-desc">Patrón Transactional Outbox para eventos de dominio, auditoría en transacción separada y <code>X-Correlation-ID</code> en logs.</p>
             </div>
             <div class="feature-box">
               <div class="feature-icon">📄</div>
-              <h4 class="feature-title">Comprobante Oficial Imprimible</h4>
-              <p class="feature-desc">Generación instantánea de comprobantes con N° de operación y exportación nativa a PDF para el usuario final.</p>
+              <h4 class="feature-title">Comprobante de Operación</h4>
+              <p class="feature-desc">Generación de comprobantes con número de operación y descarga directa desde la interfaz.</p>
             </div>
             <div class="feature-box">
               <div class="feature-icon">🧪</div>
               <h4 class="feature-title">33 Tests Automatizados</h4>
-              <p class="feature-desc">Pruebas unitarias y de integración que cubren transferencias concurrentes, autenticación JWT, RBAC y casos extremos.</p>
+              <p class="feature-desc">Pruebas unitarias y de integración en Postgres y H2 cubriendo concurrencia, RBAC, CSRF, recuperación de clave y headers HTTP.</p>
             </div>
           </div>
 
           <!-- Capturas del Sistema -->
           <div class="gallery-title">
-            <span>📸 Recorrido por la Interfaz del Sistema</span>
+            <span>Capturas del sistema</span>
           </div>
           <div class="gallery-grid">
             <div class="gallery-item" onclick="window.open('./images/02_dashboard.png', '_blank')">
               <img src="./images/02_dashboard.png" alt="Dashboard y Saldos">
-              <div class="gallery-label">Dashboard & Saldos en Vivo</div>
+              <div class="gallery-label">Dashboard &amp; Saldos</div>
             </div>
             <div class="gallery-item" onclick="window.open('./images/03_cuentas.png', '_blank')">
               <img src="./images/03_cuentas.png" alt="Mis Cuentas">
@@ -683,28 +683,31 @@
             </div>
             <div class="gallery-item" onclick="window.open('./images/04_transferencia_modal.png', '_blank')">
               <img src="./images/04_transferencia_modal.png" alt="Motor de Transferencias">
-              <div class="gallery-label">Motor de Transferencias</div>
+              <div class="gallery-label">Transferencias</div>
             </div>
             <div class="gallery-item" onclick="window.open('./images/06_comprobante.png', '_blank')">
               <img src="./images/06_comprobante.png" alt="Comprobante Oficial">
-              <div class="gallery-label">Comprobante Imprimible</div>
+              <div class="gallery-label">Comprobante</div>
             </div>
             <div class="gallery-item" onclick="window.open('./images/08_admin.png', '_blank')">
               <img src="./images/08_admin.png" alt="Panel Admin">
-              <div class="gallery-label">Panel Admin & Auditoría</div>
+              <div class="gallery-label">Panel Admin &amp; Auditoría</div>
             </div>
             <div class="gallery-item" onclick="window.open('./images/09_swagger.png', '_blank')">
               <img src="./images/09_swagger.png" alt="Swagger UI">
-              <div class="gallery-label">OpenAPI 3 / Swagger Docs</div>
+              <div class="gallery-label">OpenAPI 3 / Swagger</div>
             </div>
           </div>
 
           <div style="display: flex; gap: 14px; flex-wrap: wrap;">
             <a href="https://github.com/ignacioquindt/banco-digital" target="_blank" class="btn-primary">
-              🐙 Ver Repositorio en GitHub
+              Ver repositorio en GitHub
+            </a>
+            <a href="https://github.com/ignacioquindt/banco-digital/blob/main/docs/SECURITY_AUDIT_OWASP.md" target="_blank" class="btn-secondary">
+              Revisión OWASP API
             </a>
             <a href="./demo_banco_digital.mp4" download class="btn-secondary">
-              📥 Descargar Video Demo
+              Descargar Video Demo
             </a>
           </div>
         </div>
@@ -712,37 +715,51 @@
     </section>
 
     <!-- Otros Proyectos -->
-    <section>
+    <section id="otros-proyectos">
       <div class="section-header">
         <div class="section-tag">MÁS PROYECTOS</div>
-        <h2 class="section-title">Otros Desarrollos en GitHub</h2>
+        <h2 class="section-title">Herramientas y Desarrollos en GitHub</h2>
       </div>
 
-      <div class="other-projects-grid">
+      <div class="other-projects-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+        <div class="sub-project-card">
+          <div class="sub-card-top">
+            <div class="sub-card-tag">AppSec CLI</div>
+            <h3 class="sub-card-title">AppSec API Scanner</h3>
+            <p class="sub-card-desc">
+              CLI en Node.js (sin dependencias externas) para auditar APIs REST y tokens JWT frente a OWASP API Top 10. Detecta falta de headers defensivos, CORS permisivo con credenciales, rutas sensibles expuestas y fallas en JWT, con salida Markdown/JSON para CI.
+            </p>
+          </div>
+          <div class="sub-card-footer">
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-muted);">Node.js · JWT · OWASP</span>
+            <a href="https://github.com/ignacioquindt/appsec-api-scanner" target="_blank" class="sub-card-link">GitHub →</a>
+          </div>
+        </div>
+
         <div class="sub-project-card">
           <div class="sub-card-top">
             <div class="sub-card-tag">Full Stack App</div>
             <h3 class="sub-card-title">Disciplina App</h3>
             <p class="sub-card-desc">
-              Aplicación de seguimiento de hábitos y rendimiento personal. Diseñada con arquitectura modular, persistencia segura y panel de métricas de progreso.
+              Aplicación de seguimiento de hábitos y tareas con API REST, historial de rachas, validaciones de negocio y pruebas unitarias e integración con JUnit 5, Mockito y MockMvc.
             </p>
           </div>
           <div class="sub-card-footer">
-            <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-muted);">Spring Boot · React</span>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-muted);">Spring Boot · MySQL · React</span>
             <a href="https://github.com/ignacioquindt/disciplina-app" target="_blank" class="sub-card-link">GitHub →</a>
           </div>
         </div>
 
         <div class="sub-project-card">
           <div class="sub-card-top">
-            <div class="sub-card-tag">Backend Architecture</div>
-            <h3 class="sub-card-title">Clean API Template</h3>
+            <div class="sub-card-tag">Backend API</div>
+            <h3 class="sub-card-title">Clean API</h3>
             <p class="sub-card-desc">
-              Plantilla base con principios de Clean Architecture y Domain-Driven Design (DDD) en Java/Spring, lista para microservicios con testing integral.
+              API REST para gestión de turnos médicos con TypeScript, Express, persistencia en MongoDB con Mongoose y protección de acceso mediante API Key.
             </p>
           </div>
           <div class="sub-card-footer">
-            <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-muted);">Java 21 · Clean Arch</span>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-muted);">Node.js · TypeScript · MongoDB</span>
             <a href="https://github.com/ignacioquindt/clean-api" target="_blank" class="sub-card-link">GitHub →</a>
           </div>
         </div>
@@ -751,25 +768,25 @@
 
     <!-- Contacto / Footer -->
     <footer id="contacto">
-      <h2 class="contact-title">¿Conversamos?</h2>
+      <h2 class="contact-title">¿Charlamos?</h2>
       <p class="contact-sub">
-        Estoy en búsqueda de oportunidades profesionales donde aportar valor construyendo backend sólido y escalable.
+        Busco sumarme a equipos de Seguridad Informática (AppSec / DevSecOps) o Desarrollo Backend/Full Stack en modalidad híbrida o remota.
       </p>
 
       <div class="contact-links-row">
         <a href="mailto:ignacioquindt@gmail.com" class="contact-badge">
-          ✉️ ignacioquindt@gmail.com
+          ignacioquindt@gmail.com
         </a>
         <a href="https://linkedin.com/in/juanignacioquindt" target="_blank" class="contact-badge">
-          💼 linkedin.com/in/juanignacioquindt
+          linkedin.com/in/juanignacioquindt
         </a>
         <a href="https://github.com/ignacioquindt" target="_blank" class="contact-badge">
-          🐙 github.com/ignacioquindt
+          github.com/ignacioquindt
         </a>
       </div>
 
       <p class="copyright">
-        © 2026 Juan Ignacio Quindt · Diseñado y construido con código limpio.
+        © 2026 Juan Ignacio Quindt
       </p>
     </footer>
 
